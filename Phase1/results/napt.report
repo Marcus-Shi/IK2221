@@ -1,0 +1,28 @@
+
+    =================== NAPT Performance Report ===================
+    
+    Input Packet Rate (pps):  0.834121683185
+    Output Packet Rate (pps): 0.780856901865
+    
+    Total # of input packets:  557
+    Total # of output packets: 511
+    
+    User Zone Interface (napt-eth1):
+      - TCP packets: 330
+      - ICMP packets: 2
+      
+    Inferencing Zone Interface (napt-eth2):
+      - TCP packets: 127
+      - ICMP packets: 1
+    
+    Dropped packets: 46
+    
+    Dropped packets details:
+      - User Zone - Other: 30
+      - User Zone - ICMP Reply: 0
+      - User Zone - Other IP: 0
+      - Inferencing Zone - Other: 16
+      - Inferencing Zone - ICMP Request: 0
+      - Inferencing Zone - Other IP: 0
+    =======================================================
+    

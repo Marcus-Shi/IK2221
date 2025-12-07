@@ -1,0 +1,45 @@
+
+      ====================== Intrusion Detection System Report ======================
+      
+      System Status: Active
+      Monitoring Interfaces: ids-eth1, ids-eth3, ids-eth2
+      
+      -------------- Traffic Statistics --------------
+      Input Packet rate (pps): 0.794665825569
+      Output Packet rate (pps): 0.566292392181
+
+      Total incoming packets: 527
+      Total outgoing packets: 369
+ 
+      IPv4 packet distribution:
+        - From switch: 331
+        - From server: 128
+        - Total: 459
+      
+      Protocol distribution:
+        - ARP requests: 23
+        - ARP responses: 22
+        - ICMP traffic: 1
+        - TCP ACK packets: 88 
+        - TCP SYN packets: 16
+      
+      HTTP traffic analysis:
+        - Total HTTP packets: 226
+        - HTTP PUT requests: 63
+        - HTTP POST requests: 82 
+      
+      -------------- Security Events --------------
+      Attack patterns detected:
+        - Password file access attempts: 18
+        - Log directory access attempts: 0
+        - SQL INSERT statements: 18
+        - SQL UPDATE statements: 0
+        - SQL DELETE statements: 18
+        - Total attacks detected: 54
+      
+      Traffic handling:
+        - Packets forwarded to inspection: 135
+        - Packets dropped: 23
+      
+      ========================================================================
+    

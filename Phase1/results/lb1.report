@@ -1,0 +1,29 @@
+
+        =============== Load Balancer Report ===============
+        Traffic Summary:
+        ------------------------
+        Client Input:  229 packets (229 bytes)
+        Server Input:  208 packets (208 bytes)
+        Client Output: 150 packets (150 bytes)
+        Server Output: 243 packets (243 bytes)
+        
+        Packet Rates:
+        ------------------------
+        Input Rate (pps):  0.65544895107
+        Output Rate (pps): 0.602445347285
+        
+        Protocol Breakdown:
+        ------------------------
+        ARP Requests:     42
+        ARP Responses:    29
+        IP Packets:       323
+        TCP Packets:      322
+        ICMP Echo Req:    1
+        ICMP Echo Reply:  0
+        
+        Error Statistics:
+        ------------------------
+        Dropped Non-IP:   43
+        Dropped Non-TCP:  0
+        Total Dropped:    43
+        ====================================================
